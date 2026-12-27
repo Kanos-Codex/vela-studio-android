@@ -1,0 +1,6 @@
+{
+  "name": "Vela Studio",
+  "description": "A sleek dark creative media studio for Android with fast and deep AI chat, live voice conversations, high-resolution image generation, video storyboarding, text-to-speech, and audio transcription stored privately on device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

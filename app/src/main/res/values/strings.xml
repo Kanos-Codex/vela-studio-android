@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Vela Studio</string>
+    <string name="tab_chat">Chat</string>
+    <string name="tab_voice">Voice</string>
+    <string name="tab_create">Create</string>
+    <string name="tab_audio">Audio</string>
+    <string name="mode_ai_on">AI On</string>
+    <string name="mode_ai_off">Local</string>
+    <string name="settings_title">Studio Mode &amp; Storage</string>
+    <string name="offline_banner_chat">Offline Studio Mode — notes save privately on this device with zero AI calls.</string>
+    <string name="offline_banner_voice">Offline Studio Mode — record voice memos locally. Turn AI On for Gemini voice replies.</string>
+    <string name="offline_banner_create">Offline Studio Mode — frame local photos and plan video shot lists without AI.</string>
+    <string name="offline_banner_audio">Offline Studio Mode — uses built-in device speech and local recording notes.</string>
+    <string name="mic_permission_required">Microphone permission is needed to capture your voice.</string>
+    <string name="grant_permission">Allow Mic</string>
+    <string name="cd_vela_logo">Vela Studio emblem</string>
+    <string name="cd_settings">Open studio settings</string>
+    <string name="cd_gallery">Open saved gallery</string>
+    <string name="cd_history">Open chat history</string>
+    <string name="cd_attach_image">Attach photo</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_copy_text">Copy text</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_play_pause">Play or pause audio</string>
+</resources>
